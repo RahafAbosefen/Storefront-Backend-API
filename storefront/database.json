@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "driver": "pg",
+    "host": "postgres",
+    "port": 5432,
+    "database": "storefront",
+    "user": "postgres",
+    "password": "St0reF@2025!"
+  },
+  "test": {
+    "driver": "pg",
+    "host": "postgres",
+    "port": 5432,
+    "database": "storefront_test",
+    "user": "postgres",
+    "password": "St0reF@2025!"
+  }
+}
