@@ -26,8 +26,8 @@ Your application must make use of the following libraries:
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-link>
-cd storefront
+git clone https://github.com/RahafAbosefen/Storefront-Backend-API.git
+cd Storefront-Backend-API/storefront
 ```
 
 2. Install dependencies:
@@ -47,18 +47,18 @@ DB_HOST=postgres
 DB_PORT=5432
 DB_NAME=storefront
 DB_USER=postgres
-DB_PASSWORD=St0reF@2025!
+DB_PASSWORD=your_password
 
 # TOKEN Secret
-TOKEN_SECRET=secretstringstore
+TOKEN_SECRET=your_token_secret
 
 # Docker/Postgres
 POSTGRES_USER=postgres
-POSTGRES_PASSWORD=St0reF@2025!
+POSTGRES_PASSWORD=your_password
 POSTGRES_DB=storefront
 
 # Bcrypt Pepper
-BCRYPT_PASSWORD=myPepper!2025
+BCRYPT_PASSWORD=your_pepper
 ```
 
 4. Run migrations or manually create tables:
