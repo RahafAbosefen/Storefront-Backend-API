@@ -5,7 +5,7 @@
     "port": 5432,
     "database": "storefront",
     "user": "postgres",
-    "password": "St0reF@2025!"
+    "password": "your_password"
   },
   "test": {
     "driver": "pg",
@@ -13,6 +13,6 @@
     "port": 5432,
     "database": "storefront_test",
     "user": "postgres",
-    "password": "St0reF@2025!"
+    "password": "your_password"
   }
 }
